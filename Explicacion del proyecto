@@ -1,0 +1,17 @@
+Autora: Ruth Parini
+
+App: La aplicacion esta desarrollada en Kotlin con Jetpack Compose, su fin es poder gestionar el registro de empleados de una emepresa
+
+Funciones:
+El formulario para registrar emepleados por medio del nombre, cargo, departamento, salario y fecha de contratacion
+Lista verticalmente a los empleados con una LazyColumn
+Contiene un boton para eliminar empleados de manera individual
+
+Como Ejecutar:
+ Abrir la carpeta del proyecto android studio
+ Aguardar a que el gradle se sincronize automaticamete
+ Conectar un dispositivos fisico o inizializar un emulador
+ Presionar el boton de run en andorid studio
+ Para vizulizar los logs del ciclo debe de:
+    abrir la pestaña logcat y filtrar por tag
+    Para probar el modo oscuro debe cambiar el sistema o emulador a modo oscuro desde la configuracions
